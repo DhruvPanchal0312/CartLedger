@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 48" width="216" height="48" role="img" aria-label="Get Started">
+  <defs>
+    <linearGradient id="gStart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#118DFF"/>
+      <stop offset="100%" stop-color="#0057A2"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="212" height="44" rx="10" fill="url(#gStart)" stroke="#60B4FF" stroke-width="1.5"/>
+  <path d="M 32 15 L 47 24 L 32 33 Z" fill="#FFFFFF"/>
+  <text x="60" y="29" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">GET STARTED</text>
+</svg>

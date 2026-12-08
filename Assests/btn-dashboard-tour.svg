@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48" role="img" aria-label="Dashboard Tour">
+  <defs>
+    <linearGradient id="gDash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E66C37"/>
+      <stop offset="100%" stop-color="#B94718"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="232" height="44" rx="10" fill="url(#gDash)" stroke="#FDBA74" stroke-opacity="0.8" stroke-width="1.5"/>
+  <rect x="24" y="25" width="4" height="9" rx="1" fill="#FFFFFF"/>
+  <rect x="30" y="19" width="4" height="15" rx="1" fill="#FFFFFF"/>
+  <rect x="36" y="14" width="4" height="20" rx="1" fill="#FFFFFF"/>
+  <text x="52" y="29" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">DASHBOARD TOUR</text>
+</svg>

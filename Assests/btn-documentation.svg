@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 48" width="264" height="48" role="img" aria-label="View Documentation">
+  <defs>
+    <linearGradient id="gDocs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="260" height="44" rx="10" fill="url(#gDocs)" stroke="#118DFF" stroke-width="1.5"/>
+  <rect x="24" y="14" width="16" height="20" rx="2.5" fill="none" stroke="#60B4FF" stroke-width="2"/>
+  <line x1="28" y1="20" x2="36" y2="20" stroke="#60B4FF" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="28" y1="25" x2="36" y2="25" stroke="#60B4FF" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="52" y="29" fill="#F8FAFC" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.9">VIEW DOCUMENTATION</text>
+</svg>

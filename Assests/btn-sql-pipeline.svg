@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 48" width="214" height="48" role="img" aria-label="SQL Pipeline">
+  <defs>
+    <linearGradient id="gSql" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#197278"/>
+      <stop offset="100%" stop-color="#0F4C52"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="210" height="44" rx="10" fill="url(#gSql)" stroke="#5EEAD4" stroke-opacity="0.7" stroke-width="1.5"/>
+  <ellipse cx="32" cy="17" rx="9" ry="3.5" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <path d="M 23 17 L 23 30 C 23 32.2 27 33.5 32 33.5 C 37 33.5 41 32.2 41 30 L 41 17" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <path d="M 23 23.5 C 23 25.7 27 27 32 27 C 37 27 41 25.7 41 23.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text x="54" y="29" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">SQL PIPELINE</text>
+</svg>

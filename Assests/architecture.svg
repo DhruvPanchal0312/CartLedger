@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="End-to-End PostgreSQL to Power BI Architecture Diagram">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#118DFF"/>
+      <stop offset="100%" stop-color="#15C6F4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="16" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="38" fill="#7CC4FF" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">END-TO-END DATA ARCHITECTURE</text>
+  <text x="36" y="64" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700">From Raw Olist CSV Files to Interactive Power BI Decisions</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(36, 92)">
+    <rect width="244" height="214" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <rect width="244" height="5" rx="2.5" fill="#E66C37"/>
+    <text x="18" y="32" fill="#FFA058" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1">01  •  RAW DATA</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="17" font-weight="700">9 Olist CSV Datasets</text>
+    <g fill="#CBD5E1" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11.5">
+      <text x="18" y="84">• olist_orders_dataset</text>
+      <text x="18" y="104">• olist_order_items_dataset</text>
+      <text x="18" y="124">• olist_customers_dataset</text>
+      <text x="18" y="144">• olist_products_dataset</text>
+      <text x="18" y="164">• olist_sellers_dataset</text>
+      <text x="18" y="184">• payments, reviews, geo, i18n</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M 288 199 L 318 199" stroke="url(#arrowGrad)" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="316,192 328,199 316,206" fill="#15C6F4"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(332, 92)">
+    <rect width="256" height="214" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <rect width="256" height="5" rx="2.5" fill="#118DFF"/>
+    <text x="18" y="32" fill="#60B4FF" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1">02  •  POSTGRESQL DDL</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="17" font-weight="700">Warehouse &amp; Constraints</text>
+    <g fill="#CBD5E1" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11.5">
+      <text x="18" y="84">1_Create_Tabel.sql (9 Tables)</text>
+      <text x="18" y="108">2_Foreginkey_add.sql (6 FKs)</text>
+      <text x="18" y="132">3_add_csv_data.sql (\copy)</text>
+      <text x="18" y="156">4_index_add.sql (10 Indexes)</text>
+    </g>
+    <rect x="18" y="174" width="220" height="24" rx="6" fill="#118DFF" fill-opacity="0.14"/>
+    <text x="28" y="190" fill="#7CC4FF" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Indexed PK/FK Star Foundation</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M 596 199 L 626 199" stroke="url(#arrowGrad)" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="624,192 636,199 624,206" fill="#15C6F4"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(640, 92)">
+    <rect width="252" height="214" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <rect width="252" height="5" rx="2.5" fill="#197278"/>
+    <text x="18" y="32" fill="#5EEAD4" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1">03  •  SEMANTIC VIEWS</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="17" font-weight="700">5_Views_Create.sql</text>
+    <g fill="#CBD5E1" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11.5">
+      <text x="18" y="84">• bi_dim_product (EN + vol)</text>
+      <text x="18" y="106">• bi_fact_review_latest</text>
+      <text x="18" y="128">• bi_fact_order (SLA + late)</text>
+      <text x="18" y="150">• bi_payments_order</text>
+      <text x="18" y="172" fill="#5EEAD4" font-weight="700">→ bi_fact_sales (BI Fact)</text>
+    </g>
+    <text x="18" y="196" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Unified item, order &amp; geo view</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M 900 199 L 930 199" stroke="url(#arrowGrad)" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="928,192 940,199 928,206" fill="#15C6F4"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(944, 92)">
+    <rect width="220" height="214" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <rect width="220" height="5" rx="2.5" fill="#D9B300"/>
+    <text x="18" y="32" fill="#FDE047" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1">04  •  POWER BI</text>
+    <text x="18" y="56" fill="#FFFFFF" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="17" font-weight="700">Report.pbix (6 Pages)</text>
+    <g fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12">
+      <text x="18" y="84">1. OverView (KPIs + Map)</text>
+      <text x="18" y="104">2. Sales (YoY / YTD / 30D)</text>
+      <text x="18" y="124">3. Category &amp; Product</text>
+      <text x="18" y="144">4. Customers (27 States)</text>
+      <text x="18" y="164">5. Delivery &amp; Logistic</text>
+      <text x="18" y="184">6. Review (Seller Metrics)</text>
+    </g>
+  </g>
+</svg>
